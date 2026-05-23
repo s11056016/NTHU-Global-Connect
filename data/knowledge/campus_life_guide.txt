@@ -1,0 +1,1 @@
+campus_life_guide sample guidance for students at NTHU. This is non-official information for MVP demonstration.
